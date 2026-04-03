@@ -1,0 +1,13 @@
+.App {
+  min-height: 100vh;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+}
